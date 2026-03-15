@@ -1,0 +1,2 @@
+# Cybercrime-Reporting-and-Management-Dashboard-CCRMD-
+CyberCrime Reporting Portal is a secure web platform streamlining fraud case management for Indian law enforcement. Admin manages users/roles, oversees cases, and generates reports. Officer handles NCRP complaints, updates statuses , issues bank letters/summons/refunds, court orders, arrests, Aquest. Citizen reports fraud/tracks status via ACK no.
